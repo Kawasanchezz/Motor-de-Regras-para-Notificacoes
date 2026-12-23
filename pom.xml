@@ -28,7 +28,7 @@
         <log4j2.version>2.25.5</log4j2.version>
         <enforcer.version>3.7.0</enforcer.version>
         <cyclonedx.version>2.9.3</cyclonedx.version>
-        <dependency-check.version>13.0.0</dependency-check.version>
+        <dependency-check.version>13.1.0</dependency-check.version>
     </properties>
 
     <dependencies>
